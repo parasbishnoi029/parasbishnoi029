@@ -54,12 +54,12 @@
     <g transform="translate(17,66)">
       <rect x="0" y="0" width="460" height="10" rx="5" fill="#1f2937"/>
       <g clip-path="url(#barGrow)">
-        <rect x="0.00" y="0" width="398.68" height="10" fill="#3178c6"/>
-        <rect x="398.68" y="0" width="15.02" height="10" fill="#e34c26"/>
-        <rect x="413.69" y="0" width="13.58" height="10" fill="#3572A5"/>
-        <rect x="427.27" y="0" width="13.42" height="10" fill="#A97BFF"/>
-        <rect x="440.70" y="0" width="8.62" height="10" fill="#336790"/>
-        <rect x="449.31" y="0" width="7.44" height="10" fill="#f1e05a"/>
+        <rect x="0.00" y="0" width="379.91" height="10" fill="#3178c6"/>
+        <rect x="379.91" y="0" width="19.40" height="10" fill="#e34c26"/>
+        <rect x="399.31" y="0" width="17.77" height="10" fill="#3572A5"/>
+        <rect x="417.08" y="0" width="17.57" height="10" fill="#A97BFF"/>
+        <rect x="434.65" y="0" width="11.28" height="10" fill="#336790"/>
+        <rect x="445.92" y="0" width="9.73" height="10" fill="#f1e05a"/>
         <rect x="0" y="0" width="460" height="10" fill="url(#barSheen)"/>
       </g>
       <rect x="0" y="0" width="460" height="10" rx="5" fill="none" stroke="#000" stroke-opacity="0.25"/>
@@ -72,48 +72,48 @@
         <circle cx="6" cy="-4" r="5" fill="#3178c6" filter="url(#softGlow)"/>
         <text x="20" y="0">TypeScript</text>
         <rect x="220" y="-11" width="180" height="6" rx="3" fill="#1f2937"/>
-        <rect x="220" y="-11" height="6" rx="3" fill="#3178c6"><animate attributeName="width" values="0;156.00" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
-        <text x="450" y="0" text-anchor="end" fill="#9ca3af">86.7%</text>
+        <rect x="220" y="-11" height="6" rx="3" fill="#3178c6"><animate attributeName="width" values="0;148.66" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
+        <text x="450" y="0" text-anchor="end" fill="#9ca3af">82.6%</text>
       </g>
       <!-- LANG 2 -->
       <g transform="translate(24,138)">
         <circle cx="6" cy="-4" r="5" fill="#e34c26" filter="url(#softGlow)"/>
         <text x="20" y="0">HTML</text>
         <rect x="220" y="-11" width="180" height="6" rx="3" fill="#1f2937"/>
-        <rect x="220" y="-11" height="6" rx="3" fill="#e34c26"><animate attributeName="width" values="0;5.88" dur="1.4s" begin="0.45s" fill="freeze"/></rect>
-        <text x="450" y="0" text-anchor="end" fill="#9ca3af">3.3%</text>
+        <rect x="220" y="-11" height="6" rx="3" fill="#e34c26"><animate attributeName="width" values="0;7.59" dur="1.4s" begin="0.45s" fill="freeze"/></rect>
+        <text x="450" y="0" text-anchor="end" fill="#9ca3af">4.2%</text>
       </g>
       <!-- LANG 3 -->
       <g transform="translate(24,168)">
         <circle cx="6" cy="-4" r="5" fill="#3572A5" filter="url(#softGlow)"/>
         <text x="20" y="0">Python</text>
         <rect x="220" y="-11" width="180" height="6" rx="3" fill="#1f2937"/>
-        <rect x="220" y="-11" height="6" rx="3" fill="#3572A5"><animate attributeName="width" values="0;5.31" dur="1.4s" begin="0.6s" fill="freeze"/></rect>
-        <text x="450" y="0" text-anchor="end" fill="#9ca3af">3.0%</text>
+        <rect x="220" y="-11" height="6" rx="3" fill="#3572A5"><animate attributeName="width" values="0;6.95" dur="1.4s" begin="0.6s" fill="freeze"/></rect>
+        <text x="450" y="0" text-anchor="end" fill="#9ca3af">3.9%</text>
       </g>
       <!-- LANG 4 -->
       <g transform="translate(24,198)">
         <circle cx="6" cy="-4" r="5" fill="#A97BFF" filter="url(#softGlow)"/>
         <text x="20" y="0">Kotlin</text>
         <rect x="220" y="-11" width="180" height="6" rx="3" fill="#1f2937"/>
-        <rect x="220" y="-11" height="6" rx="3" fill="#A97BFF"><animate attributeName="width" values="0;5.25" dur="1.4s" begin="0.75s" fill="freeze"/></rect>
-        <text x="450" y="0" text-anchor="end" fill="#9ca3af">2.9%</text>
+        <rect x="220" y="-11" height="6" rx="3" fill="#A97BFF"><animate attributeName="width" values="0;6.87" dur="1.4s" begin="0.75s" fill="freeze"/></rect>
+        <text x="450" y="0" text-anchor="end" fill="#9ca3af">3.8%</text>
       </g>
       <!-- LANG 5 -->
       <g transform="translate(24,228)">
         <circle cx="6" cy="-4" r="5" fill="#336790" filter="url(#softGlow)"/>
         <text x="20" y="0">PLpgSQL</text>
         <rect x="220" y="-11" width="180" height="6" rx="3" fill="#1f2937"/>
-        <rect x="220" y="-11" height="6" rx="3" fill="#336790"><animate attributeName="width" values="0;3.37" dur="1.4s" begin="0.9s" fill="freeze"/></rect>
-        <text x="450" y="0" text-anchor="end" fill="#9ca3af">1.9%</text>
+        <rect x="220" y="-11" height="6" rx="3" fill="#336790"><animate attributeName="width" values="0;4.41" dur="1.4s" begin="0.9s" fill="freeze"/></rect>
+        <text x="450" y="0" text-anchor="end" fill="#9ca3af">2.5%</text>
       </g>
       <!-- LANG 6 -->
       <g transform="translate(24,258)">
         <circle cx="6" cy="-4" r="5" fill="#f1e05a" filter="url(#softGlow)"/>
         <text x="20" y="0">JavaScript</text>
         <rect x="220" y="-11" width="180" height="6" rx="3" fill="#1f2937"/>
-        <rect x="220" y="-11" height="6" rx="3" fill="#f1e05a"><animate attributeName="width" values="0;2.91" dur="1.4s" begin="1.05s" fill="freeze"/></rect>
-        <text x="450" y="0" text-anchor="end" fill="#9ca3af">1.6%</text>
+        <rect x="220" y="-11" height="6" rx="3" fill="#f1e05a"><animate attributeName="width" values="0;3.81" dur="1.4s" begin="1.05s" fill="freeze"/></rect>
+        <text x="450" y="0" text-anchor="end" fill="#9ca3af">2.1%</text>
       </g>
     </g>
   </g>
